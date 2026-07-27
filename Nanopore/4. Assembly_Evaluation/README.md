@@ -1,7 +1,5 @@
 # Nanopore Assembly Evaluation
 
-## Overview
-
 This folder contains scripts used to evaluate and optimize Oxford Nanopore long-read genome assembly workflows.
 
 Multiple polishing strategies were tested to improve Nanopore assembly accuracy, including:
