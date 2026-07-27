@@ -13,3 +13,5 @@ Multiple polishing strategies were tested to improve Nanopore assembly accuracy,
 - Additional Illumina-based correction using Polypolish and Pypolca
 
 Following assembly and polishing, genome quality was assessed using contamination filtering (Kraken) and assembly evaluation metrics (CheckM).
+
+# Workflow can refer to the Flowchart in the manuscript

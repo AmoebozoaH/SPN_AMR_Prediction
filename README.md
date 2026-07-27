@@ -17,3 +17,5 @@ The workflow includes:
 7. Comparative analysis and visualization
 
 The overall workflow follows the comparison of short-read, long-read, and hybrid assembly approaches described in the study.
+
+side note: the highest version of the script are the most recently used ones.

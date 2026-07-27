@@ -1,6 +1,9 @@
 import pandas as pd
 from pathlib import Path
 
+# function: resort/rename all raw data files into a new directory for downstream analysis (convenience purposes)
+# note: edit path, file names to reuse
+
 # ========= PATHS =========
 MAP = Path("/disk1/carol/Part2/txt/final_illumina_nanopore_mapping.xlsx")
 

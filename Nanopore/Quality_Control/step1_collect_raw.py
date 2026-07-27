@@ -2,6 +2,8 @@ import pandas as pd
 from pathlib import Path
 import shutil
 
+# function: extract target raw data files according to the mapping file
+
 MAP = Path("/disk1/carol/Part2/txt/illumina_nanopore_mapping.xlsx")
 
 # set directory
